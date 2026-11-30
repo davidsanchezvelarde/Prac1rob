@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>practica1_cinematica</name>
+  <version>1.0.0</version>
+  <description>Practica 1: ejecucion de trayectorias Joint, Lineal y Circular en el UR3e y registro de posicion, velocidad y aceleracion articulares.</description>
+  <maintainer email="contacto.sanchezvelardedavid@gmail.com">David Sanchez Velarde</maintainer>
+  <maintainer email="gorkaruiz2004@gmail.com">Gorka Ruiz</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>shape_msgs</exec_depend>
+  <exec_depend>moveit_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>practica1_interfaces</exec_depend>
+  <exec_depend>launcher_robots_lab_robotica</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-matplotlib</exec_depend>
+
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
