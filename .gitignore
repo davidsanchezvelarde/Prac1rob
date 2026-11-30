@@ -1,0 +1,7 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+# Datos generados al ejecutar la practica (los de ejemplo estan en resultados_ejemplo/)
+datos_practica1/
